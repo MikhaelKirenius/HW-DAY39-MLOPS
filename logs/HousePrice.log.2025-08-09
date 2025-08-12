@@ -1,0 +1,37 @@
+2025-08-09 22:39:06 | HousePrice | INFO | Loading configuration from C:\Users\PC\Documents\mlops day 39 hw\config\config.yaml
+2025-08-09 22:39:06 | HousePrice | INFO | Configuration loaded successfully
+2025-08-09 22:39:06 | HousePrice | INFO | Deleted existing MLflow database
+2025-08-09 22:39:06 | HousePrice | INFO | Starting pipeline execution
+2025-08-09 22:39:07 | HousePrice | INFO | MLflow setup completed. Tracking URI: sqlite:///mlflow.db
+2025-08-09 22:39:07 | HousePrice | INFO | Experiment name: house_price_prediction
+2025-08-09 22:39:08 | HousePrice | INFO | Started pipeline run with ID: 0f13fd01fcf0499a97b839a55a283468
+2025-08-09 22:39:08 | HousePrice | INFO | Step 1: Loading data
+2025-08-09 22:39:08 | HousePrice | INFO | Train path: C:\Users\PC\Documents\mlops day 39 hw\artifacts\train.csv, Test path: C:\Users\PC\Documents\mlops day 39 hw\artifacts\test.csv
+2025-08-09 22:39:08 | HousePrice | INFO | Loading data from C:\Users\PC\Documents\mlops day 39 hw\artifacts\train.csv
+2025-08-09 22:39:08 | HousePrice | INFO | Data Train loaded successfully with shape (1460, 81)
+2025-08-09 22:39:08 | HousePrice | INFO | Step 2: Preprocessing data
+2025-08-09 22:39:08 | HousePrice | INFO | Initialized DataProcessor
+2025-08-09 22:39:08 | HousePrice | INFO | Starting fit_transform process
+2025-08-09 22:39:08 | HousePrice | INFO | Fitting StandardScaler for numeric columns
+2025-08-09 22:39:08 | HousePrice | INFO | Fit_transform completed successfully
+2025-08-09 22:39:08 | HousePrice | INFO | Saving preprocessors to models/preprocessing
+2025-08-09 22:39:08 | HousePrice | INFO | Preprocessors saved successfully
+2025-08-09 22:39:08 | HousePrice | INFO | Step 3: Training and evaluating models
+2025-08-09 22:39:08 | HousePrice | INFO | MLflow setup completed successfully
+2025-08-09 22:39:08 | HousePrice | INFO | Initialized ModelTrainer with experiment: house_price_prediction
+2025-08-09 22:39:08 | HousePrice | INFO | Starting training of all models
+2025-08-09 22:39:08 | HousePrice | INFO | Training random_forest regression model
+2025-08-09 22:39:08 | HousePrice | INFO | Creating model of type: random_forest
+2025-08-09 22:39:08 | HousePrice | INFO | Successfully created random_forest model
+2025-08-09 22:39:18 | HousePrice | INFO | Completed training random_forest regression model
+2025-08-09 22:39:18 | HousePrice | INFO | Metrics: {'RMSE': np.float64(29075.593003459657), 'MSE': np.float64(845390108.5028322)}
+2025-08-09 22:39:18 | HousePrice | INFO | Training xgb regression model
+2025-08-09 22:39:18 | HousePrice | INFO | Creating model of type: xgb
+2025-08-09 22:39:18 | HousePrice | INFO | Successfully created xgb model
+2025-08-09 22:39:21 | HousePrice | INFO | Completed training xgb regression model
+2025-08-09 22:39:21 | HousePrice | INFO | Metrics: {'RMSE': np.float64(25986.26355877082), 'MSE': np.float64(675285893.7459003)}
+2025-08-09 22:39:21 | HousePrice | INFO | Selecting best regression model (lowest RMSE)
+2025-08-09 22:39:21 | HousePrice | INFO | Selected xgb as best model (RMSE=25986.2636)
+2025-08-09 22:39:21 | HousePrice | INFO | Best model metrics: {'RMSE': np.float64(25986.26355877082), 'MSE': np.float64(675285893.7459003)}
+2025-08-09 22:39:21 | HousePrice | INFO | Completed training all models
+2025-08-09 22:39:21 | HousePrice | INFO | Pipeline execution completed successfully
